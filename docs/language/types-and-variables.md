@@ -13,7 +13,7 @@ DAP provides four foundational primitive data types with predictable default zer
 | `integer` | 64-bit signed integer | `0` | `0`, `42`, `-15` |
 | `real` | Floating-point real number | `0.0` | `3.14`, `-0.5`, `100.0` |
 | `string` | UTF-8 string text | `""` | `"Hello"`, `"DAP Pseudocode"` |
-| `char` | Single character | `" "` (space) | `"a"`, `"Z"`, `"9"` |
+| `char` / `character` | Single character | `" "` (space) | `"a"`, `"Z"`, `"9"` |
 
 ---
 

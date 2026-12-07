@@ -114,6 +114,11 @@ const (
 	DEALLOCATE
 )
 
+// TypeAliases maps alternative type names to their canonical name.
+var TypeAliases = map[string]string{
+	"character": "char",
+}
+
 // ReservedKeywords nyimpen mapping keyword bahasa DAP ke TokenKind-nya masing-masing.
 var ReservedKeywords = map[string]TokenKind{
 	"var":          VAR,

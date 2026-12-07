@@ -179,6 +179,8 @@ func symbolHandler(lex *lexer, regex *regexp.Regexp) {
 
 	if kind, exists := ReservedKeywords[value]; exists {
 		lex.push(NewToken(kind, value, lex.Pos, nil))
+	} else if alias, exists := TypeAliases[value]; exists {
+		lex.push(NewToken(IDENTIFIER, alias, lex.Pos, nil))
 	} else {
 		lex.push(NewToken(IDENTIFIER, value, lex.Pos, nil))
 	}

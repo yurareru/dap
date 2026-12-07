@@ -1,0 +1,16 @@
+program CharacterAlias
+kamus
+    c : character
+    d : char
+    type Huruf : <
+        h : character
+    >
+    x : Huruf
+algoritma
+    output(c == ' ')
+    c <- 'Z'
+    d <- c
+    output(d)
+    x.h <- 'q'
+    output(x.h)
+endprogram

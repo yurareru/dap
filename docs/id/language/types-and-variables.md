@@ -13,7 +13,7 @@ DAP menyediakan empat tipe data dasar dengan nilai awal (zero-value) yang terdef
 | `integer` | Bilangan bulat bertanda (64-bit) | `0` | `0`, `42`, `-15` |
 | `real` | Bilangan pecahan / desimal (float) | `0.0` | `3.14`, `-0.5`, `100.0` |
 | `string` | Teks rangkaian karakter (UTF-8) | `""` | `"Halo"`, `"Pseudocode DAP"` |
-| `char` | Karakter tunggal | `" "` (spasi) | `"a"`, `"Z"`, `"9"` |
+| `char` / `character` | Karakter tunggal | `" "` (spasi) | `"a"`, `"Z"`, `"9"` |
 
 ---
 
