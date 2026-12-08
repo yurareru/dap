@@ -1,0 +1,11 @@
+program MultiOutput
+kamus
+    a : integer
+    b : real
+algoritma
+    a <- 7
+    b <- 2.5
+    output("Tipe A =", a)
+    output("A dan B:", a, b, true)
+    output(a)
+endprogram

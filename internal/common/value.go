@@ -1203,9 +1203,11 @@ var builtinDispatchTable = map[string]BuiltinHandler{
 				elements = []Value{vals}
 			}
 
-			for _, v := range elements {
-				fmt.Printf("%v\n", PrintValueInterpreter(v))
+			parts := make([]string, len(elements))
+			for i, v := range elements {
+				parts[i] = fmt.Sprintf("%v", PrintValueInterpreter(v))
 			}
+			fmt.Println(strings.Join(parts, " "))
 			return res.Success(Null{})
 		},
 	},
