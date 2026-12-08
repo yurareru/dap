@@ -1,0 +1,18 @@
+program IntToStringTest
+kamus
+    n, i, j : integer
+    baris : string
+algoritma
+    n <- 3
+    for i <- 1 to n do
+        baris <- ""
+        for j <- 1 to n do
+            if j > 1 then
+                baris <- baris + " "
+            endif
+            baris <- baris + inttostring(j)
+        endfor
+        output(baris)
+    endfor
+    output("x" + intToString(42) + IntToString(-7))
+endprogram
